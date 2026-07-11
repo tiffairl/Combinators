@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+div p {
+ color: blue;
+}
+
+div > p {
+ font-weight: bold;
+}
+
+h2 + p {
+ color: red;
+}
+</style>
+</head>
+<body>
+
+<div>
+  <p>This is proof of the direct child of div.</p>
+  <section>
+    <p>This child inside the first div.</p>
+  </section>
+</div>
+
+<h2>You can see the pattern in this.</h2>
+<p>It goes on in the first.</p>
+<p>And in the second. It's a family.</p>
+
+</body>
+</html>
